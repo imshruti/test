@@ -1,0 +1,43 @@
+{
+  "file": "crc_response_upset_all.csv",
+  "name": "CRC PDX models, response by treatment and by pathway",
+  "header": 0,
+  "separator": ";",
+  "skip": 0,
+  "meta": [
+    {
+      "type": "id",
+      "index": 0,
+      "name": "Model"
+    },
+    {
+      "type": "integer",
+      "index": 1,
+      "name": "treatments_tested"
+    },
+    {
+      "type": "integer",
+      "index": 2,
+      "name": "axes_tested"
+    },
+    {
+      "type": "integer",
+      "index": 3,
+      "name": "axes_sensitive"
+    }
+  ],
+  "sets": [
+    {
+      "format": "binary",
+      "start": 4,
+      "end": 15
+    },
+    {
+      "format": "binary",
+      "start": 16,
+      "end": 22
+    }
+  ],
+  "description": "51 colorectal PDX models from NIBR-PDXE. A set membership of 1 means the model was called sensitive. 0 means not sensitive, which includes never tested.",
+  "source": "Gao et al. 2015, Nature Medicine, doi 10.1038/nm.3954"
+}
